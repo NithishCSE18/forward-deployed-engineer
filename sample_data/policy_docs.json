@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SOP-SUPPORT-001",
+    "title": "Support account access verification",
+    "clearance": "Support_Agent",
+    "content": "Verify account ownership using the approved identity workflow before changing contact details, credentials, or account access. Never disclose a password or bypass MFA."
+  },
+  {
+    "id": "SOP-SUPPORT-002",
+    "title": "Support intake and escalation",
+    "clearance": "Support_Agent",
+    "content": "Record the customer impact, affected service, and observed timeline. Escalate suspected security incidents immediately and do not promise an outcome before the owning team reviews it."
+  },
+  {
+    "id": "SOP-BILLING-001",
+    "title": "Refund approval thresholds",
+    "clearance": "Billing_Manager",
+    "content": "Billing Managers may approve documented refunds up to $100.00 after validating the transaction. Amounts above $100.00, unclear charges, and repeated credits require finance review. Never expose complete payment-card numbers."
+  },
+  {
+    "id": "SOP-BILLING-002",
+    "title": "Billing disputes and invoice corrections",
+    "clearance": "Billing_Manager",
+    "content": "Compare the invoice with the active subscription and transaction record. Route suspected duplicate charges and cancellation disputes to billing review; communicate only verified adjustments."
+  },
+  {
+    "id": "SOP-SECURITY-001",
+    "title": "SOC2 incident escalation",
+    "clearance": "Admin",
+    "content": "Escalate suspected unauthorized access, exposure, or data integrity incidents to the security incident commander immediately. Preserve audit evidence, timestamps, and affected system identifiers. Do not delete or alter evidence."
+  },
+  {
+    "id": "SOP-ADMIN-001",
+    "title": "Privileged account and access rules",
+    "clearance": "Admin",
+    "content": "Privileged access changes require an approved ticket, least-privilege scope, and an independent reviewer. Emergency access must be time-bound and recorded in the audit trail."
+  }
+]
